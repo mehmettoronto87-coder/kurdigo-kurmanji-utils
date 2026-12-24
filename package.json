@@ -1,0 +1,44 @@
+{
+  "name": "kurdigo-kurmanji-utils",
+  "version": "0.1.0",
+  "description": "Dependency-free JavaScript utilities for the Kurmanji alphabet, Unicode normalization, sorting, and keyboard shortcuts.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/node.mjs",
+    "check": "node --check src/index.js && node --check examples/node.mjs"
+  },
+  "engines": {
+    "node": ">=18.14"
+  },
+  "keywords": [
+    "kurmanji",
+    "kurdish",
+    "kurmanci",
+    "hawar",
+    "unicode",
+    "alphabet",
+    "sorting",
+    "keyboard",
+    "zero-dependencies"
+  ],
+  "license": "MIT",
+  "author": "Mehmet Tatli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mehmettoronto87-coder/kurdigo-kurmanji-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mehmettoronto87-coder/kurdigo-kurmanji-utils/issues"
+  },
+  "homepage": "https://github.com/mehmettoronto87-coder/kurdigo-kurmanji-utils#readme"
+}
